@@ -8,7 +8,7 @@ I am a hobbyist developer, and avid Linux user. My distro of choice is [Project 
 
 # My Social Media Links:
 
-<p align="center">
+<p align="left">
   <a href="https://bsky.app/profile/thathollowtgirl.bsky.social"><img src="buttons/bluesky.svg" alt="Bluesky" width="300"></a><br>
   <a href="https://discordapp.com/users/917438708163182632"><img src="buttons/discord.svg" alt="Discord" width="300"></a><br>
   <a href="https://github.com/thegamershollow"><img src="buttons/github.svg" alt="GitHub" width="300"></a><br>
