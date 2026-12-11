@@ -1,16 +1,7 @@
 # Welcome
 
-Hi my name is Ethan I like video games and am a hobbiest developer, I know a lot about Python and hope to learn other languages as well.
+Hi, I'm Ethan/Sae. My Pronouns are __She/Her__ & __They/Them__.
 
-### My Blog
+I have ADHD and Autism, and am __gender-fluid/trans__.
 
-You can find my blog at [thegamershollow.github.io](http://thegamershollow.github.io)
-
-### Social Media
-
-You can find my social media and discord profile at [thegamershollow.github.io/links](http://thegamershollow.github.io/links)
-
-
-### RiiTag
-
-<a href="https://riitag.t0g3pii.de/user/917438708163182632"><img src="https://riitag.t0g3pii.de/917438708163182632/tag.png" alt="RiiTag" /></a>
+I am a hobbyist developer, and avid Linux user. My distro of choice is [Project Bluefin](https://projectbluefin.io) a Distro made by Universal Blue based on GnomeOS (previously based on Fedora Silverblue)
